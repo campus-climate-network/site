@@ -6,6 +6,10 @@ const nextConfig: NextConfig = {
     // the default 1 MB body limit is too small. The form caps logos at 4 MB
     // (member-org.ts); Vercel's function payload ceiling is 4.5 MB.
     serverActions: { bodySizeLimit: '5mb' },
+    // Upgrades here are reviewed by hand, so `next dev` shouldn't add a block
+    // to AGENTS.md telling coding agents to follow its upgrade reminders. Its
+    // separate docs block (`agentRules`) stays on and is committed.
+    agentUpgrade: false,
   },
   images: {
     remotePatterns: [
