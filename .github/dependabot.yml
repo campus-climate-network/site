@@ -18,6 +18,12 @@ updates:
       - dependency-name: typescript
         update-types:
           - version-update:semver-major
+      # eslint-plugin-react (via eslint-config-next) caps ESLint at 9, and
+      # ESLint 10 crashes `bun run lint` — remove this once it ships support:
+      # https://github.com/jsx-eslint/eslint-plugin-react/pull/4022
+      - dependency-name: eslint
+        update-types:
+          - version-update:semver-major
       # Types should track the deployed Node runtime (engines: 26.x).
       - dependency-name: '@types/node'
         update-types:
