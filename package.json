@@ -21,7 +21,7 @@
     "clsx": "^2.1.1",
     "lucide-react": "^1.96.0",
     "mapbox-gl": "^3.37.1",
-    "motion": "^14.14.0",
+    "motion": "^15.0.3",
     "next": "^16.5.3",
     "next-sanity": "^13.6.0",
     "notion-client": "^8.0.8",
